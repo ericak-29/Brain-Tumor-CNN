@@ -1,0 +1,59 @@
+# 1A — Brain Tumor Classification: CNN Notebook
+"""
+**Mini-Project Submission — Component 1A**
+
+This notebook implements, trains, and evaluates a Convolutional Neural Network (CNN)
+that classifies brain MRI scans into four categories:
+
+- `glioma`
+- `meningioma`
+- `notumor`
+- `pituitary`
+
+**Dataset:** Kaggle *Brain Tumor MRI Dataset* (Masoud Nickparvar).
+Download link: https://www.kaggle.com/datasets/masoudnickparvar/brain-tumor-mri-dataset
+
+Expected folder structure after download/extraction:
+
+```
+brain_tumor_dataset/
+├── Training/
+│   ├── glioma/
+│   ├── meningioma/
+│   ├── notumor/
+│   └── pituitary/
+└── Testing/
+    ├── glioma/
+    ├── meningioma/
+    ├── notumor/
+    └── pituitary/
+```
+
+Update `DATA_DIR` in the next cell to point at wherever you've placed this folder
+(e.g. after downloading via `kagglehub` or the Kaggle CLI).
+"""
+
+"""
+1B — Brain Tumor Classification: Streamlit App
+Mini-Project Submission — Component 1B
+
+Loads the CNN trained in 1A (`brain_tumor_cnn_model.keras`) and serves a simple
+web UI where a user uploads a brain MRI image and receives a predicted class
+(glioma / meningioma / notumor / pituitary) with confidence scores.
+
+Run locally with:
+    streamlit run 1B_Streamlit_App.py
+
+Required files in the same directory (both produced by the 1A notebook):
+    - brain_tumor_cnn_model.keras
+    - class_names.json
+"""
+
+** Command to setup the environment and install the required libraries**
+
+python3 -m venv venv #for environment
+source venv/bin/activate     # to setup and activate
+#all the requiremnets needed for the project are installed using the below command
+pip3 install tensorflow numpy matplotlib seaborn scikit-learn pillow streamlit nbformat
+
+streamlit run 1B_Streamlit_App.py #for running the project
